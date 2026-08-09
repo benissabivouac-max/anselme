@@ -3,441 +3,418 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anselme — Sites premium, croissance &amp; accompagnement Apple</title>
-<meta name="description" content="Anselme conçoit des sites web premium propulsés par l'IA, puis accompagne votre croissance (SEO) et votre écosystème Apple. Pour cabinets d'avocats, agences immobilières, restaurants et indépendants.">
+<title>Kapsalon</title>
+<meta name="description" content="Kapsalon - Freestyle Food. Order delivery or pickup. 3855 Decarie Blvd, Montreal.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header class="nav" id="nav">
-  <div class="nav-inner">
-    <a href="#hero" class="logo">Anselme</a>
+<!-- SIDE MENU -->
+<div class="side-menu-overlay" id="sideMenuOverlay"></div>
+<nav class="side-menu" id="sideMenu">
+  <button class="side-menu-close" id="sideMenuClose" aria-label="Close menu">&times;</button>
 
-    <nav class="nav-links" id="navLinks">
-      <a href="#services" data-en="What we do">Ce qu'on fait</a>
-      <a href="#clients" data-en="Who it's for">Pour qui</a>
-      <a href="#work" data-en="Work">Réalisations</a>
-      <a href="#process" data-en="Process">Méthode</a>
-      <a href="#team" data-en="Team">Équipe</a>
-      <a href="#contact" data-en="Contact">Contact</a>
-    </nav>
+  <button class="btn-signin">Sign in</button>
 
-    <div class="nav-actions">
-      <button class="lang-toggle" id="langToggle" aria-label="Switch language">
-        <span class="lang-fr">FR</span><span class="lang-sep">/</span><span class="lang-en active">EN</span>
-      </button>
-      <a href="#contact" class="btn btn-primary btn-small magnetic" data-en="Book a call">Réserver un appel</a>
-      <button class="burger" id="burger" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </div>
+  <ul class="side-menu-links">
+    <li>
+      <a href="#top">
+        <span class="icon icon-home" aria-hidden="true"></span>
+        Home
+      </a>
+    </li>
+    <li>
+      <a href="#register">
+        <span class="icon icon-register" aria-hidden="true"></span>
+        Register
+      </a>
+    </li>
+  </ul>
+
+  <div class="side-menu-divider"></div>
+
+  <ul class="side-menu-links">
+    <li>
+      <a href="#lang">
+        <span class="icon icon-globe" aria-hidden="true"></span>
+        Français
+      </a>
+    </li>
+  </ul>
+
+  <div class="powered-by">Powered by <span class="powered-by-b">B</span><span class="powered-by-r">R</span></div>
+</nav>
+
+<header class="topbar" id="top">
+  <button class="burger" id="burgerBtn" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
 </header>
 
 <main>
 
-  <!-- HERO -->
-  <section id="hero" class="section hero dark">
-    <canvas id="hero-canvas"></canvas>
-    <div class="container hero-content">
-      <p class="eyebrow reveal" data-en="Websites · Growth · Apple Concierge">Sites web · Croissance · Concierge Apple</p>
-      <h1 class="hero-title reveal" data-en="Websites that grow <em>your business</em> — not just represent it.">Des sites qui font grandir <em>votre activité</em> — pas seulement votre image.</h1>
-      <p class="hero-subtitle reveal" data-en="Anselme designs premium, AI-built websites — then stays by your side with SEO growth and personal Apple tech support, so your business keeps moving forward.">Anselme conçoit des sites premium propulsés par l'IA — puis reste à vos côtés pour votre référencement (SEO) et votre écosystème Apple, pour que votre entreprise avance, sans interruption.</p>
-      <div class="hero-actions reveal">
-        <a href="#contact" class="btn btn-primary magnetic" data-en="Book a call">Réserver un appel</a>
-        <a href="#services" class="btn btn-ghost magnetic" data-en="See what we do">Voir ce qu'on fait</a>
-      </div>
-    </div>
-    <div class="scroll-cue reveal" aria-hidden="true"><span></span></div>
+  <section class="hero">
+    <img src="img/hero.jpg" alt="Kapsalon" class="hero-img">
   </section>
 
-  <!-- SERVICES / 3 PILLARS -->
-  <section id="services" class="section light">
-    <div class="container">
-      <p class="eyebrow reveal" data-en="What we do">Ce qu'on fait</p>
-      <h2 class="section-title reveal" data-en="Three ways we <em>move your business forward</em>.">Trois leviers pour <em>faire avancer</em> votre activité.</h2>
+  <div class="order-toggle">
+    <button class="order-toggle-btn active">Delivery</button>
+    <button class="order-toggle-btn">Pickup</button>
+  </div>
 
-      <div class="pillars">
-        <div class="pillar reveal">
-          <span class="pillar-num">01</span>
-          <div class="pillar-body">
-            <h3 data-en="Premium Websites">Sites premium</h3>
-            <p data-en="Custom, high-performance websites built with AI speed and real craft — designed to convert, not just look good.">Des sites sur mesure, hautes performances, conçus avec la rapidité de l'IA et l'exigence d'un vrai savoir-faire — pensés pour convertir, pas seulement pour plaire.</p>
-          </div>
-        </div>
-        <div class="pillar pillar-reverse reveal">
-          <span class="pillar-num">02</span>
-          <div class="pillar-body">
-            <h3 data-en="Growth Accompaniment">Accompagnement croissance</h3>
-            <p data-en="Ongoing SEO and optimization so your visibility keeps improving long after launch.">Un accompagnement SEO continu pour que votre visibilité progresse bien après la mise en ligne.</p>
-          </div>
-        </div>
-        <div class="pillar reveal">
-          <span class="pillar-num">03</span>
-          <div class="pillar-body">
-            <h3 data-en="Apple Tech Concierge">Concierge tech Apple</h3>
-            <p data-en="Personal setup, updates and support across your Apple devices — Mac, iPhone, iPad. Apple only, no compromise. Available on its own or bundled with your website.">Configuration, mises à jour et support personnalisés sur vos appareils Apple — Mac, iPhone, iPad. Exclusivement Apple. Disponible seul ou avec votre site web.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <p class="status-closed">Closed</p>
+  <p class="status-opens">Opens</p>
+  <p class="address">3855 Decarie Blvd, Montreal &nbsp;&bull;&nbsp; <a href="#more-info" class="more-info-link">More Info</a></p>
 
-  <!-- WHO WE WORK WITH -->
-  <section id="clients" class="section dark">
-    <div class="container">
-      <p class="eyebrow reveal" data-en="Who it's for">Pour qui</p>
-      <h2 class="section-title reveal" data-en="Built for <em>the scale</em> of your ambition.">Adapté à <em>la hauteur</em> de vos ambitions.</h2>
+  <hr class="hr">
 
-      <div class="grid grid-2">
-        <div class="card card-outline reveal">
-          <span class="tag" data-en="Premium">Premium</span>
-          <h3 data-en="Law firms & real estate agencies">Cabinets d'avocats &amp; agences immobilières</h3>
-          <p data-en="A full-scale digital presence for high-stakes, high-trust industries — where every detail signals credibility.">Une présence digitale à la hauteur d'enjeux et d'une confiance élevés — où chaque détail compte pour votre crédibilité.</p>
-        </div>
-        <div class="card card-outline reveal">
-          <span class="tag" data-en="Essential">Essential</span>
-          <h3 data-en="Restaurants, independents & small trade">Restaurants, indépendants &amp; artisans</h3>
-          <p data-en="The same premium quality, at a scale and pace that fits your business.">La même exigence de qualité, à un rythme et une échelle adaptés à votre activité.</p>
+  <div class="search-wrap">
+    <input type="text" class="search-input" placeholder="Search menu...">
+    <span class="icon icon-search" aria-hidden="true"></span>
+  </div>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-target="student-promo">Student promo</button>
+    <button class="tab" data-target="kapsalon-menu">Kapsalon Menu</button>
+    <button class="tab" data-target="appetizers">Appetizers</button>
+    <button class="tab" data-target="kap-burgers">Kap Burgers</button>
+    <button class="tab" data-target="kap-waffles">Kap Waffles</button>
+    <button class="tab" data-target="chicken-menu">Chicken Menu</button>
+    <button class="tab" data-target="kap-tex-mex">KAP Tex-Mex</button>
+    <button class="tab" data-target="kap-salads">Kap Salads</button>
+    <button class="tab" data-target="milkshakes">Milkshakes</button>
+    <button class="tab" data-target="kap-desserts">Kap Desserts (Kap Salty Waffle)</button>
+  </nav>
+  <hr class="hr">
+
+  <div class="menu">
+
+    <section class="menu-category" id="student-promo">
+      <h2>Student promo</h2>
+      <p class="category-pending">Menu items for this category haven't been captured yet.</p>
+    </section>
+
+    <section class="menu-category" id="kapsalon-menu">
+      <h2>Kapsalon Menu</h2>
+
+      <div class="item">
+        <img src="img/menu/kapsalon-kids.jpg" alt="Kids Kapsalon" class="item-img">
+        <div class="item-body">
+          <h3>Kids Kapsalon</h3>
+          <p class="item-desc">The base is with fries</p>
+          <p class="item-price">$9.99</p>
         </div>
       </div>
-    </div>
-  </section>
+      <hr class="hr item-divider">
 
-  <!-- SELECTED WORK -->
-  <section id="work" class="section dark">
-    <div class="container">
-      <p class="eyebrow reveal" data-en="Selected Work">Réalisations</p>
-      <h2 class="section-title reveal" data-en="Real sites, <em>built and live</em>.">De vrais sites, <em>conçus et en ligne</em>.</h2>
-
-      <div class="grid grid-2">
-        <a href="https://frxdetailing.fr" target="_blank" rel="noopener noreferrer" class="work-card reveal">
-          <div class="browser-frame">
-            <div class="browser-bar">
-              <span class="traffic traffic-red"></span><span class="traffic traffic-yellow"></span><span class="traffic traffic-green"></span>
-              <span class="browser-url">frxdetailing.fr</span>
-            </div>
-            <div class="browser-preview browser-preview-1"><img src="img/work/frx.jpg" alt="FRX Detailing" loading="lazy"></div>
-          </div>
-          <div class="work-info">
-            <span class="tag" data-en="Essential">Essential</span>
-            <h3>FRX Detailing</h3>
-            <p data-en="Mobile car &amp; textile detailing, at your door.">Nettoyage auto &amp; textile à domicile.</p>
-            <span class="card-link" data-en="Visit site ↗">Voir le site ↗</span>
-          </div>
-        </a>
-        <a href="https://darling-daifuku-300735.netlify.app" target="_blank" rel="noopener noreferrer" class="work-card reveal">
-          <div class="browser-frame">
-            <div class="browser-bar">
-              <span class="traffic traffic-red"></span><span class="traffic traffic-yellow"></span><span class="traffic traffic-green"></span>
-              <span class="browser-url">espace-gold-change.fr</span>
-            </div>
-            <div class="browser-preview browser-preview-2"><img src="img/work/gold.jpg" alt="Espace Gold Change" loading="lazy"></div>
-          </div>
-          <div class="work-info">
-            <span class="tag" data-en="Premium">Premium</span>
-            <h3>Espace Gold Change</h3>
-            <p data-en="Gold, jewelry &amp; currency exchange — trusted local expertise since 2010.">Rachat d'or, bijoux &amp; change de devises — expertise locale de confiance depuis 2010.</p>
-            <span class="card-link" data-en="Visit site ↗">Voir le site ↗</span>
-          </div>
-        </a>
-        <a href="https://calm-brioche-d5824e.netlify.app" target="_blank" rel="noopener noreferrer" class="work-card reveal">
-          <div class="browser-frame">
-            <div class="browser-bar">
-              <span class="traffic traffic-red"></span><span class="traffic traffic-yellow"></span><span class="traffic traffic-green"></span>
-              <span class="browser-url">les-caudalies.fr</span>
-            </div>
-            <div class="browser-preview browser-preview-3"><img src="img/work/caudalies.jpg" alt="Les Caudalies" loading="lazy"></div>
-          </div>
-          <div class="work-info">
-            <span class="tag" data-en="Essential">Essential</span>
-            <h3>Les Caudalies</h3>
-            <p data-en="Fine French dining in the heart of Vichy.">Gastronomie française au cœur de Vichy.</p>
-            <span class="card-link" data-en="Visit site ↗">Voir le site ↗</span>
-          </div>
-        </a>
-        <a href="https://sunny-malasada-fe6603.netlify.app" target="_blank" rel="noopener noreferrer" class="work-card reveal">
-          <div class="browser-frame">
-            <div class="browser-bar">
-              <span class="traffic traffic-red"></span><span class="traffic traffic-yellow"></span><span class="traffic traffic-green"></span>
-              <span class="browser-url">vichy-immobilier.fr</span>
-            </div>
-            <div class="browser-preview browser-preview-4"><img src="img/work/immobilier.jpg" alt="Vichy Immobilier" loading="lazy"></div>
-          </div>
-          <div class="work-info">
-            <span class="tag" data-en="Premium">Premium</span>
-            <h3>Vichy Immobilier</h3>
-            <p data-en="Real estate sales &amp; rentals, 25+ years of local expertise.">Vente &amp; location immobilière, 25 ans d'expertise locale.</p>
-            <span class="card-link" data-en="Visit site ↗">Voir le site ↗</span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- HIGHLIGHT STATS -->
-  <section id="highlight" class="section light stats-section">
-    <div class="container">
-      <div class="stats-row">
-        <div class="stat reveal">
-          <span class="stat-num">04</span>
-          <p data-en="Live projects across 4 industries">Projets en ligne dans 4 secteurs</p>
-        </div>
-        <div class="stat reveal">
-          <span class="stat-num">02</span>
-          <p data-en="Languages, one seamless experience">Langues, une seule expérience fluide</p>
-        </div>
-        <div class="stat reveal">
-          <span class="stat-num">100%</span>
-          <p data-en="AI-accelerated, hand-refined">Accéléré par l'IA, affiné à la main</p>
+      <div class="item">
+        <img src="img/menu/kapsalon-medium.jpg" alt="Medium Kapsalon" class="item-img">
+        <div class="item-body">
+          <h3>Medium Kapsalon</h3>
+          <p class="item-desc">The base is with fries</p>
+          <p class="item-price">$13.00</p>
         </div>
       </div>
-    </div>
-  </section>
+      <hr class="hr item-divider">
 
-  <!-- PROCESS -->
-  <section id="process" class="section dark">
-    <div class="container">
-      <p class="eyebrow reveal" data-en="Process">Méthode</p>
-      <h2 class="section-title reveal" data-en="From first call to <em>ongoing growth</em>.">Du premier échange à la <em>croissance continue</em>.</h2>
-
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <span class="timeline-num">01</span>
-          <div>
-            <h3 data-en="Discover">Découverte</h3>
-            <p data-en="We learn your business, your clients, your ambitions.">On apprend à connaître votre activité, vos clients, vos ambitions.</p>
-          </div>
-        </div>
-        <div class="timeline-item reveal">
-          <span class="timeline-num">02</span>
-          <div>
-            <h3 data-en="Design &amp; Build">Conception &amp; développement</h3>
-            <p data-en="AI-accelerated development, refined by hand — live in days, not months.">Un développement accéléré par l'IA, affiné à la main — en ligne en quelques jours, pas en mois.</p>
-          </div>
-        </div>
-        <div class="timeline-item reveal">
-          <span class="timeline-num">03</span>
-          <div>
-            <h3 data-en="Launch">Lancement</h3>
-            <p data-en="Your site goes live — polished, fast, and ready to convert.">Votre site est en ligne — soigné, rapide, prêt à convertir.</p>
-          </div>
-        </div>
-        <div class="timeline-item reveal">
-          <span class="timeline-num">04</span>
-          <div>
-            <h3 data-en="Grow">Croissance</h3>
-            <p data-en="Ongoing SEO and Apple tech support keep you moving forward.">Un accompagnement SEO et technique continu, pour avancer sans interruption.</p>
-          </div>
+      <div class="item">
+        <img src="img/menu/kapsalon-large.jpg" alt="Large Kapsalon" class="item-img">
+        <div class="item-body">
+          <h3>Large Kapsalon</h3>
+          <p class="item-desc">The base is with fries</p>
+          <p class="item-price">$16.00</p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- TEAM -->
-  <section id="team" class="section light">
-    <div class="container">
-      <p class="eyebrow reveal" data-en="Team">Équipe</p>
-      <h2 class="section-title reveal" data-en="Two people, <em>one standard</em>.">Deux personnes, <em>une seule exigence</em>.</h2>
+    <section class="menu-category" id="appetizers">
+      <h2>Appetizers</h2>
 
-      <div class="team-grid">
-        <div class="person reveal">
-          <div class="avatar" aria-hidden="true">BB</div>
-          <div class="person-body">
-            <h3>Ben Bivouac</h3>
-            <p class="role" data-en="Founder — Paris/Remote">Fondateur — France</p>
-            <p data-en="20 years old, AI-native builder obsessed with turning fast technology into real business results.">20 ans, bâtisseur natif de l'IA, obsédé par l'idée de transformer une technologie rapide en résultats business concrets.</p>
-          </div>
-        </div>
-        <div class="person reveal">
-          <div class="avatar" aria-hidden="true">TG</div>
-          <div class="person-body">
-            <h3>Tom Gauthier</h3>
-            <p class="role" data-en="Partner — Paris">Associé — Paris</p>
-            <p data-en="Based in Paris, bringing bilingual reach and local expertise to serve clients across France.">Basé à Paris, il apporte la portée bilingue et l'expertise locale pour accompagner les clients partout en France.</p>
-          </div>
+      <div class="item">
+        <img src="img/menu/mozzarella-sticks.jpg" alt="3 Mozzarella Sticks" class="item-img">
+        <div class="item-body">
+          <h3>3 Mozzarella Sticks</h3>
+          <p class="item-desc">(3 pieces)</p>
+          <p class="item-price">$5.99</p>
         </div>
       </div>
-    </div>
-  </section>
+      <hr class="hr item-divider">
 
-  <!-- PROOF -->
-  <section id="proof" class="section dark">
-    <div class="container">
-      <p class="eyebrow reveal" data-en="Proof">Résultats</p>
-      <h2 class="section-title reveal" data-en="Client results, <em>coming soon</em>.">Les retours clients <em>arrivent bientôt</em>.</h2>
-
-      <div class="grid grid-3">
-        <div class="card card-placeholder reveal">
-          <span class="badge" data-en="Coming soon">Bientôt</span>
-          <p class="quote" data-en="“ ”">« »</p>
-          <p class="quote-name" data-en="Client testimonial">Témoignage client</p>
-        </div>
-        <div class="card card-placeholder reveal">
-          <span class="badge" data-en="Coming soon">Bientôt</span>
-          <p class="quote" data-en="“ ”">« »</p>
-          <p class="quote-name" data-en="Client testimonial">Témoignage client</p>
-        </div>
-        <div class="card card-placeholder reveal">
-          <span class="badge" data-en="Coming soon">Bientôt</span>
-          <p class="quote" data-en="“ ”">« »</p>
-          <p class="quote-name" data-en="Client testimonial">Témoignage client</p>
+      <div class="item">
+        <img src="img/menu/falafels.jpg" alt="4 Falafels" class="item-img">
+        <div class="item-body">
+          <h3>4 Falafels</h3>
+          <p class="item-desc">4 pieces</p>
+          <p class="item-price">$5.99</p>
         </div>
       </div>
-    </div>
-  </section>
+      <hr class="hr item-divider">
 
-  <!-- CONTACT -->
-  <section id="contact" class="section dark contact-section">
-    <div class="container contact-content">
-      <p class="eyebrow reveal" data-en="Contact">Contact</p>
-      <h2 class="section-title reveal" data-en="Let's build something <em>that grows with you</em>.">Construisons ensemble quelque chose <em>qui grandit avec vous</em>.</h2>
-      <p class="hero-subtitle reveal" data-en="Tell us about your business — we'll reply personally.">Parlez-nous de votre activité — nous vous répondrons personnellement.</p>
-      <a href="mailto:bmsinesspro@gmail.com" class="btn btn-primary btn-large magnetic reveal">bmsinesspro@gmail.com</a>
-    </div>
-  </section>
+      <div class="item">
+        <div class="item-img item-img-placeholder" aria-hidden="true"></div>
+        <div class="item-body">
+          <h3>Onion Rings</h3>
+          <p class="item-price">$5.99</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <img src="img/menu/sweet-potatoes.jpg" alt="Sweet Potatoes" class="item-img">
+        <div class="item-body">
+          <h3>Sweet Potatoes</h3>
+          <p class="item-price">$5.99</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-category" id="kap-burgers">
+      <h2>Kap Burgers</h2>
+
+      <div class="item">
+        <img src="img/menu/classic-burger.jpg" alt="The Classic Burger" class="item-img">
+        <div class="item-body">
+          <h3>The Classic Burger</h3>
+          <p class="item-desc">Ground beef, cheddar, caramelized onion, mushroom, arugula, and house sauce.</p>
+          <p class="item-price">$12.99</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <div class="item-img item-img-placeholder" aria-hidden="true"></div>
+        <div class="item-body">
+          <h3>The Big Boss</h3>
+          <p class="item-desc">Double ground beef, double cheddar, caramelized onion, pickle, beef bacon, and&hellip;</p>
+          <p class="item-price">$15.75</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <img src="img/menu/crispy-chicken-burger.jpg" alt="The Crispy Chicken Burger" class="item-img">
+        <div class="item-body">
+          <h3>The Crispy Chicken Burger</h3>
+          <p class="item-desc">Crispy chicken filet, red cabbage, cheddar, pickle, and honey mustard.</p>
+          <p class="item-price">$14.75</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <img src="img/menu/italian-burger.jpg" alt="The Italian Burger" class="item-img">
+        <div class="item-body">
+          <h3>The Italian Burger</h3>
+          <p class="item-desc">Ground beef, cheddar, caramelized onion, mozza stick, arugula, and pesto sauce.</p>
+          <p class="item-price">$15.25</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <div class="item-img item-img-placeholder" aria-hidden="true"></div>
+        <div class="item-body">
+          <h3>The Black Bun Burger</h3>
+          <p class="item-desc">Double ground beef, double cheddar, fried onion, and bbq sauce.</p>
+          <p class="item-price"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-category" id="kap-waffles">
+      <h2>Kap Waffles</h2>
+
+      <div class="item">
+        <div class="item-img item-img-placeholder" aria-hidden="true"></div>
+        <div class="item-body">
+          <h3>The Classic Waffle</h3>
+          <p class="item-desc">Crispy chicken fillet, red cabbage, cheddar cheese, avocado, mustard-honey.</p>
+          <p class="item-price">$15.99</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <img src="img/menu/waffle-spicy-cocktail.jpg" alt="Waffle Spicy Cocktail" class="item-img">
+        <div class="item-body">
+          <h3>Waffle Spicy Cocktail</h3>
+          <p class="item-desc">Crispy chicken fillet, red cabbage, jalapeno cheddar, pickle, and hot sauce.</p>
+          <p class="item-price">$15.99</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <img src="img/menu/beef-waffle.jpg" alt="The Beef Waffle" class="item-img">
+        <div class="item-body">
+          <h3>The Beef Waffle</h3>
+          <p class="item-desc">Ground beef, caramelized onion, cheddar cheese, red cabbage, pickle, and bbq&hellip;</p>
+          <p class="item-price"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-category" id="chicken-menu">
+      <h2>Chicken Menu</h2>
+      <p class="category-pending">Menu items for this category haven't been captured yet.</p>
+    </section>
+
+    <section class="menu-category" id="kap-tex-mex">
+      <h2>KAP Tex-Mex</h2>
+
+      <div class="item">
+        <div class="item-body item-body-full">
+          <h3>Fiesta Assortment</h3>
+          <p class="item-desc">3 Poppers, 3 Chicken Tenders, 3 Mozzarella Sticks</p>
+          <p class="item-price">$14.99</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <div class="item-body item-body-full">
+          <h3>Crispy Assortment</h3>
+          <p class="item-desc">3 Chicken Wings, 3 Nuggets, and Onion Rings</p>
+          <p class="item-price">$14.99</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-category" id="kap-salads">
+      <h2>Kap Salads</h2>
+
+      <div class="item">
+        <img src="img/menu/caesar-salad.jpg" alt="Caesar Salad" class="item-img">
+        <div class="item-body">
+          <h3>Caesar Salad</h3>
+          <p class="item-desc">Arugula, parmesan, crouton, and poullet.</p>
+          <p class="item-price">$14.50</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <img src="img/menu/greek-salad.jpg" alt="Greek Salad" class="item-img">
+        <div class="item-body">
+          <h3>Greek Salad</h3>
+          <p class="item-desc">Cucumber, tomato, onion, and feta cheese.</p>
+          <p class="item-price">$14.00</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <div class="item-body item-body-full">
+          <h3>Cabbage Salad</h3>
+          <p class="item-desc">Cabbage, carrot, and chef's seasoning.</p>
+          <p class="item-price">$10.99</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <div class="item-img item-img-placeholder" aria-hidden="true"></div>
+        <div class="item-body">
+          <h3>Smoked Salmon Salad</h3>
+          <p class="item-desc"></p>
+          <p class="item-price"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-category" id="milkshakes">
+      <h2>Milkshakes</h2>
+
+      <div class="item">
+        <img src="img/menu/milkshake-bueno.jpg" alt="Milkshake Bueno" class="item-img">
+        <div class="item-body">
+          <h3>Milkshake Bueno</h3>
+          <p class="item-price">$7.00</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <img src="img/menu/milkshake-oreo.jpg" alt="Milkshake Oreo" class="item-img">
+        <div class="item-body">
+          <h3>Milkshake Oreo</h3>
+          <p class="item-price">$7.00</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <img src="img/menu/milkshake-nutella.jpg" alt="Milkshake Nutella" class="item-img">
+        <div class="item-body">
+          <h3>Milkshake Nutella</h3>
+          <p class="item-price">$7.00</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <img src="img/menu/milkshake-raffaello.jpg" alt="Milkshake Raffaello" class="item-img">
+        <div class="item-body">
+          <h3>Milkshake Raffaello</h3>
+          <p class="item-price">$7.00</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <div class="item-body item-body-full">
+          <h3>Milkshake KitKat</h3>
+          <p class="item-price">$7.00</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <div class="item-body item-body-full">
+          <h3>Milkshake Bounty</h3>
+          <p class="item-price">$7.00</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <div class="item-body item-body-full">
+          <h3>Milkshake Reese</h3>
+          <p class="item-price">$7.00</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-category" id="kap-desserts">
+      <h2>Kap Desserts (Kap Salty Waffle)</h2>
+
+      <div class="item">
+        <img src="img/menu/dessert-gourmet.jpg" alt="The Gourmet" class="item-img">
+        <div class="item-body">
+          <h3>The Gourmet</h3>
+          <p class="item-desc">Regular waffle, Nutella, 2 scoops of vanilla, and whipped cream.</p>
+          <p class="item-price">$13.99</p>
+        </div>
+      </div>
+      <hr class="hr item-divider">
+
+      <div class="item">
+        <div class="item-img item-img-placeholder" aria-hidden="true"></div>
+        <div class="item-body">
+          <h3>The Classic</h3>
+          <p class="item-desc">Regular waffle, Nutella, hazelnut, and banana.</p>
+          <p class="item-price"></p>
+        </div>
+      </div>
+    </section>
+
+  </div>
 
 </main>
 
-<footer class="footer">
-  <div class="container footer-inner">
-    <span class="logo small">Anselme</span>
-    <p data-en="© 2026 Anselme — Ben Bivouac &amp; Tom Gauthier">© 2026 Anselme — Ben Bivouac &amp; Tom Gauthier</p>
-  </div>
-</footer>
-
 <script src="js/main.js"></script>
-<script type="module">
-  // 3D particle sphere in the hero — forms a sphere, disperses on scroll, parallax on mouse.
-  import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
-
-  const canvas = document.getElementById('hero-canvas');
-  if (canvas && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-
-    const BREAKPOINTS = { mobile: 600, tablet: 1024 };
-    const screenW = window.innerWidth;
-    const device =
-      screenW <= BREAKPOINTS.mobile ? 'mobile' :
-      screenW <= BREAKPOINTS.tablet ? 'tablet' : 'desktop';
-
-    const PROFILES = {
-      mobile:  { count: 1400, pixelRatio: 1.5, camX: -3,   camY: 0, camZ: 16 },
-      tablet:  { count: 1800, pixelRatio: 2.0, camX: -4,   camY: 2, camZ: 15 },
-      desktop: { count: 2600, pixelRatio: 2.0, camX: -6.5, camY: 0, camZ: 15 },
-    };
-    const CFG = PROFILES[device];
-
-    const scene = new THREE.Scene();
-    const camera = new THREE.PerspectiveCamera(60, canvas.clientWidth / canvas.clientHeight, 0.1, 100);
-    camera.position.set(CFG.camX, CFG.camY, CFG.camZ);
-
-    const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, CFG.pixelRatio));
-
-    function resize() {
-      const w = canvas.clientWidth, h = canvas.clientHeight;
-      renderer.setSize(w, h, false);
-      camera.aspect = w / h;
-      camera.updateProjectionMatrix();
-    }
-
-    const COUNT = CFG.count;
-    const positions = new Float32Array(COUNT * 3);
-    const homePos = new Float32Array(COUNT * 3);
-    const randDir = new Float32Array(COUNT * 3);
-    const R = 6.2;
-    for (let i = 0; i < COUNT; i++) {
-      const t = i / COUNT;
-      const phi = Math.acos(1 - 2 * t);
-      const theta = Math.PI * (1 + Math.sqrt(5)) * i;
-      const x = R * Math.sin(phi) * Math.cos(theta);
-      const y = R * Math.sin(phi) * Math.sin(theta);
-      const z = R * Math.cos(phi);
-      homePos[i * 3] = x; homePos[i * 3 + 1] = y; homePos[i * 3 + 2] = z;
-      positions[i * 3] = x; positions[i * 3 + 1] = y; positions[i * 3 + 2] = z;
-      const len = Math.sqrt(x * x + y * y + z * z);
-      randDir[i * 3] = x / len; randDir[i * 3 + 1] = y / len; randDir[i * 3 + 2] = z / len;
-    }
-
-    const geo = new THREE.BufferGeometry();
-    geo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
-
-    // cream particles — visible against Anselme's dark ink hero
-    const mat = new THREE.PointsMaterial({
-      color: 0xf4f2ed,
-      size: 0.055,
-      transparent: true,
-      opacity: 0.75,
-      sizeAttenuation: true,
-    });
-    const points = new THREE.Points(geo, mat);
-    scene.add(points);
-
-    // faint second layer in gold for depth
-    const geo2 = new THREE.BufferGeometry();
-    const pos2 = new Float32Array(600 * 3);
-    for (let i = 0; i < 600; i++) {
-      const t = i / 600; const phi = Math.acos(1 - 2 * t); const theta = Math.PI * (1 + Math.sqrt(5)) * i;
-      pos2[i * 3] = (R + 0.5) * Math.sin(phi) * Math.cos(theta);
-      pos2[i * 3 + 1] = (R + 0.5) * Math.sin(phi) * Math.sin(theta);
-      pos2[i * 3 + 2] = (R + 0.5) * Math.cos(phi);
-    }
-    geo2.setAttribute('position', new THREE.BufferAttribute(pos2, 3));
-    const mat2 = new THREE.PointsMaterial({ color: 0xc9a876, size: 0.07, transparent: true, opacity: 0.6, sizeAttenuation: true });
-    const points2 = new THREE.Points(geo2, mat2);
-    scene.add(points2);
-
-    let mouseX = 0, mouseY = 0, targetRotX = 0, targetRotY = 0;
-    window.addEventListener('mousemove', e => {
-      mouseX = (e.clientX / window.innerWidth - 0.5);
-      mouseY = (e.clientY / window.innerHeight - 0.5);
-    }, { passive: true });
-
-    let disperse = 0;
-    function onScroll() {
-      const hero = document.querySelector('.hero');
-      const rect = hero.getBoundingClientRect();
-      const p = Math.max(0, Math.min(1, -rect.top / (rect.height * 0.8)));
-      disperse = p;
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-
-    resize();
-    window.addEventListener('resize', resize);
-    onScroll();
-
-    const clock = new THREE.Clock();
-    function animate() {
-      requestAnimationFrame(animate);
-      const time = clock.getElapsedTime();
-      const arr = geo.attributes.position.array;
-      for (let i = 0; i < COUNT; i++) {
-        const d = disperse * (3 + (i % 7));
-        const breathe = Math.sin(time * 0.6 + i * 0.1) * 0.04;
-        arr[i * 3] = homePos[i * 3] + randDir[i * 3] * d + randDir[i * 3] * breathe;
-        arr[i * 3 + 1] = homePos[i * 3 + 1] + randDir[i * 3 + 1] * d + randDir[i * 3 + 1] * breathe;
-        arr[i * 3 + 2] = homePos[i * 3 + 2] + randDir[i * 3 + 2] * d + randDir[i * 3 + 2] * breathe;
-      }
-      geo.attributes.position.needsUpdate = true;
-
-      targetRotY += (mouseX * 0.5 - targetRotY) * 0.05;
-      targetRotX += (mouseY * 0.3 - targetRotX) * 0.05;
-      points.rotation.y = time * 0.04 + targetRotY;
-      points.rotation.x = targetRotX;
-      points2.rotation.y = time * 0.03 - targetRotY * 0.5;
-      points2.rotation.x = targetRotX * 0.5;
-
-      const fade = 1 - disperse * 0.6;
-      mat.opacity = 0.75 * fade;
-      mat2.opacity = 0.6 * fade;
-
-      renderer.render(scene, camera);
-    }
-    animate();
-  }
-</script>
 </body>
 </html>
