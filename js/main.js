@@ -18,14 +18,25 @@
   sideMenuClose.addEventListener('click', closeMenu);
   sideMenuOverlay.addEventListener('click', closeMenu);
 
+  var tabsNav = document.getElementById('tabs');
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
   var sections = tabs.map(function (tab) {
     return document.getElementById(tab.dataset.target);
   });
 
+  var suppressScrollSpy = false;
+  var suppressTimer = null;
+
   tabs.forEach(function (tab, i) {
     tab.addEventListener('click', function () {
-      setActiveTab(tab);
+      setActiveTab(tab, true);
+
+      suppressScrollSpy = true;
+      if (suppressTimer) clearTimeout(suppressTimer);
+      suppressTimer = setTimeout(function () {
+        suppressScrollSpy = false;
+      }, 700);
+
       var target = sections[i];
       if (target) {
         var offset = target.getBoundingClientRect().top + window.scrollY - 160;
@@ -34,16 +45,27 @@
     });
   });
 
-  function setActiveTab(tab) {
+  function centerTabInNav(tab) {
+    var navRect = tabsNav.getBoundingClientRect();
+    var tabRect = tab.getBoundingClientRect();
+    var currentScroll = tabsNav.scrollLeft;
+    var delta = (tabRect.left + tabRect.width / 2) - (navRect.left + navRect.width / 2);
+    tabsNav.scrollTo({ left: currentScroll + delta, behavior: 'smooth' });
+  }
+
+  function setActiveTab(tab, centerIt) {
     tabs.forEach(function (t) {
       t.classList.remove('active');
     });
     tab.classList.add('active');
-    tab.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+    if (centerIt) {
+      centerTabInNav(tab);
+    }
   }
 
   var ticking = false;
   window.addEventListener('scroll', function () {
+    if (suppressScrollSpy) return;
     if (ticking) return;
     ticking = true;
     requestAnimationFrame(function () {
@@ -55,7 +77,7 @@
         }
       });
       if (!tabs[currentIndex].classList.contains('active')) {
-        setActiveTab(tabs[currentIndex]);
+        setActiveTab(tabs[currentIndex], true);
       }
       ticking = false;
     });
