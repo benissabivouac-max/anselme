@@ -1,0 +1,275 @@
+{
+  "_comment": "Single source of truth for the menu. tools/build.py generates menu.html and menu-fr.html from this file — edit here, never in the generated HTML. price: null renders an empty price. image: null with photoMissing:true renders a dashed placeholder (a photo exists on the real site but we do not have it yet); image: null without the flag renders a text-only row, matching items that have no photo on the real site.",
+
+  "categories": [
+    {
+      "id": "student-promo",
+      "name": { "en": "Student promo", "fr": "Promo étudiante" },
+      "items": [
+        {
+          "name": { "en": "Small Kapsalon + Drink", "fr": "Petit Kapsalon + Boisson" },
+          "desc": null, "price": 10.00, "image": null
+        }
+      ]
+    },
+    {
+      "id": "kapsalon-menu",
+      "name": { "en": "Kapsalon Menu", "fr": "Menu Kapsalon" },
+      "items": [
+        {
+          "name": { "en": "Kids Kapsalon", "fr": "Kapsalon Enfant" },
+          "desc": { "en": "The base is with fries", "fr": "La base est avec frites" },
+          "price": 9.99, "image": "img/menu/kapsalon-kids.jpg"
+        },
+        {
+          "name": { "en": "Medium Kapsalon", "fr": "Kapsalon Moyen" },
+          "desc": { "en": "The base is with fries", "fr": "La base est avec frites" },
+          "price": 13.00, "image": "img/menu/kapsalon-medium.jpg"
+        },
+        {
+          "name": { "en": "Large Kapsalon", "fr": "Kapsalon Grand" },
+          "desc": { "en": "The base is with fries", "fr": "La base est avec frites" },
+          "price": 16.00, "image": "img/menu/kapsalon-large.jpg"
+        }
+      ]
+    },
+    {
+      "id": "appetizers",
+      "name": { "en": "Appetizers", "fr": "Entrées" },
+      "items": [
+        {
+          "name": { "en": "3 Mozzarella Sticks", "fr": "3 Bâtonnets de mozzarella" },
+          "desc": { "en": "(3 pieces)", "fr": "(3 morceaux)" },
+          "price": 5.99, "image": "img/menu/mozzarella-sticks.jpg"
+        },
+        {
+          "name": { "en": "4 Falafels", "fr": "4 Falafels" },
+          "desc": { "en": "4 pieces", "fr": "4 morceaux" },
+          "price": 5.99, "image": "img/menu/falafels.jpg"
+        },
+        {
+          "name": { "en": "Onion Rings", "fr": "Rondelles d'oignon" },
+          "desc": null, "price": 5.99, "image": "img/menu/onion-rings.jpg"
+        },
+        {
+          "name": { "en": "Sweet Potatoes", "fr": "Patates douces" },
+          "desc": null, "price": 5.99, "image": "img/menu/sweet-potatoes.jpg"
+        }
+      ]
+    },
+    {
+      "id": "kap-burgers",
+      "name": { "en": "Kap Burgers", "fr": "Kap Burgers" },
+      "items": [
+        {
+          "name": { "en": "The Classic Burger", "fr": "The Classic Burger" },
+          "desc": {
+            "en": "Ground beef, cheddar, caramelized onion, mushroom, arugula, and house sauce.",
+            "fr": "Bœuf haché, cheddar, oignons caramélisés, champignons, roquette et sauce maison."
+          },
+          "price": 12.99, "image": "img/menu/classic-burger.jpg"
+        },
+        {
+          "name": { "en": "The Big Boss", "fr": "The Big Boss" },
+          "desc": {
+            "en": "Double ground beef, double cheddar, caramelized onion, pickle, beef bacon, and house sauce.",
+            "fr": "Double bœuf haché, double cheddar, oignons caramélisés, cornichon, bacon de bœuf et sauce maison."
+          },
+          "price": 15.75, "image": "img/menu/big-boss.jpg"
+        },
+        {
+          "name": { "en": "The Crispy Chicken Burger", "fr": "The Crispy Chicken Burger" },
+          "desc": {
+            "en": "Crispy chicken filet, red cabbage, cheddar, pickle, and honey mustard.",
+            "fr": "Filet de poulet croustillant, chou rouge, cheddar, cornichon et moutarde au miel."
+          },
+          "price": 14.75, "image": "img/menu/crispy-chicken-burger.jpg"
+        },
+        {
+          "name": { "en": "The Italian Burger", "fr": "The Italian Burger" },
+          "desc": {
+            "en": "Ground beef, cheddar, caramelized onion, mozza stick, arugula, and pesto sauce.",
+            "fr": "Bœuf haché, cheddar, oignons caramélisés, bâtonnet de mozzarella, roquette et sauce pesto."
+          },
+          "price": 15.25, "image": "img/menu/italian-burger.jpg"
+        },
+        {
+          "name": { "en": "The Black Bun Burger", "fr": "The Black Bun Burger" },
+          "desc": {
+            "en": "Double ground beef, double cheddar, fried onion, and bbq sauce.",
+            "fr": "Double bœuf haché, double cheddar, oignons frits et sauce BBQ."
+          },
+          "price": 15.75, "image": null
+        },
+        {
+          "name": { "en": "The Veggie Burger", "fr": "The Veggie Burger" },
+          "desc": {
+            "en": "Vegetarian meat, humus, mushroom, arugula, and house sauce.",
+            "fr": "Simili-viande végé, houmous, champignons, roquette et sauce maison."
+          },
+          "price": 12.99, "image": null
+        }
+      ]
+    },
+    {
+      "id": "kap-waffles",
+      "name": { "en": "Kap Waffles", "fr": "Kap Waffles" },
+      "items": [
+        {
+          "name": { "en": "The Classic Waffle", "fr": "The Classic Waffle" },
+          "desc": {
+            "en": "Crispy chicken fillet, red cabbage, cheddar cheese, avocado, mustard-honey.",
+            "fr": "Filet de poulet croustillant, chou rouge, cheddar, avocat, moutarde-miel."
+          },
+          "price": 15.99, "image": null, "photoMissing": true
+        },
+        {
+          "name": { "en": "Waffle Spicy Cocktail", "fr": "Waffle Spicy Cocktail" },
+          "desc": {
+            "en": "Crispy chicken fillet, red cabbage, jalapeno cheddar, pickle, and hot sauce.",
+            "fr": "Filet de poulet croustillant, chou rouge, cheddar jalapeño, cornichon et sauce piquante."
+          },
+          "price": 15.99, "image": "img/menu/waffle-spicy-cocktail.jpg"
+        },
+        {
+          "name": { "en": "The Beef Waffle", "fr": "The Beef Waffle" },
+          "desc": {
+            "en": "Ground beef, caramelized onion, cheddar cheese, red cabbage, pickle, and bbq…",
+            "fr": "Bœuf haché, oignons caramélisés, cheddar, chou rouge, cornichon et sauce BBQ…"
+          },
+          "price": 15.99, "priceEstimated": true, "image": "img/menu/beef-waffle.jpg"
+        }
+      ]
+    },
+    {
+      "id": "chicken-menu",
+      "name": { "en": "Chicken Menu", "fr": "Menu Poulet" },
+      "items": [
+        {
+          "name": { "en": "3 Chicken Tenders", "fr": "3 Filets de poulet" },
+          "desc": { "en": "Chicken Tenders only", "fr": "Filets de poulet seulement" },
+          "price": 8.99, "image": null
+        },
+        {
+          "name": { "en": "6 Chicken Tenders", "fr": "6 Filets de poulet" },
+          "desc": { "en": "Chicken Tenders only", "fr": "Filets de poulet seulement" },
+          "price": 17.00, "image": null
+        },
+        {
+          "name": { "en": "6 Chicken Wings", "fr": "6 Ailes de poulet" },
+          "desc": { "en": "Chicken Wings only", "fr": "Ailes de poulet seulement" },
+          "price": 7.99, "image": null
+        },
+        {
+          "name": { "en": "12 Chicken Wings", "fr": "12 Ailes de poulet" },
+          "desc": { "en": "Chicken Wings only", "fr": "Ailes de poulet seulement" },
+          "price": 15.99, "image": null
+        },
+        {
+          "name": { "en": "6 Chicken Nuggets", "fr": "6 Croquettes de poulet" },
+          "desc": { "en": "Chicken Nuggets only", "fr": "Croquettes de poulet seulement" },
+          "price": 6.99, "image": null
+        },
+        {
+          "name": { "en": "12 Chicken Nuggets", "fr": "12 Croquettes de poulet" },
+          "desc": { "en": "Chicken Nuggets only", "fr": "Croquettes de poulet seulement" },
+          "price": 11.99, "image": null
+        }
+      ]
+    },
+    {
+      "id": "kap-tex-mex",
+      "name": { "en": "KAP Tex-Mex", "fr": "KAP Tex-Mex" },
+      "items": [
+        {
+          "name": { "en": "Fiesta Assortment", "fr": "Assortiment Fiesta" },
+          "desc": {
+            "en": "3 Poppers, 3 Chicken Tenders, 3 Mozzarella Sticks",
+            "fr": "3 poppers, 3 filets de poulet, 3 bâtonnets de mozzarella"
+          },
+          "price": 14.99, "image": null
+        },
+        {
+          "name": { "en": "Crispy Assortment", "fr": "Assortiment Croustillant" },
+          "desc": {
+            "en": "3 Chicken Wings, 3 Nuggets, and Onion Rings",
+            "fr": "3 ailes de poulet, 3 croquettes et rondelles d'oignon"
+          },
+          "price": 14.99, "image": null
+        }
+      ]
+    },
+    {
+      "id": "kap-salads",
+      "name": { "en": "Kap Salads", "fr": "Kap Salades" },
+      "items": [
+        {
+          "name": { "en": "Caesar Salad", "fr": "Salade César" },
+          "desc": {
+            "en": "Arugula, parmesan, crouton, and poullet.",
+            "fr": "Roquette, parmesan, croûtons et poulet."
+          },
+          "price": 14.50, "image": "img/menu/caesar-salad.jpg"
+        },
+        {
+          "name": { "en": "Greek Salad", "fr": "Salade grecque" },
+          "desc": {
+            "en": "Cucumber, tomato, onion, and feta cheese.",
+            "fr": "Concombre, tomate, oignon et feta."
+          },
+          "price": 14.00, "image": "img/menu/greek-salad.jpg"
+        },
+        {
+          "name": { "en": "Cabbage Salad", "fr": "Salade de chou" },
+          "desc": {
+            "en": "Cabbage, carrot, and chef's seasoning.",
+            "fr": "Chou, carotte et assaisonnement du chef."
+          },
+          "price": 10.99, "image": null
+        },
+        {
+          "name": { "en": "Smoked Salmon Salad", "fr": "Salade au saumon fumé" },
+          "desc": null, "price": null, "image": null, "photoMissing": true
+        }
+      ]
+    },
+    {
+      "id": "milkshakes",
+      "name": { "en": "Milkshakes", "fr": "Milkshakes" },
+      "items": [
+        { "name": { "en": "Milkshake Bueno", "fr": "Milkshake Bueno" }, "desc": null, "price": 7.00, "image": "img/menu/milkshake-bueno.jpg" },
+        { "name": { "en": "Milkshake Oreo", "fr": "Milkshake Oreo" }, "desc": null, "price": 7.00, "image": "img/menu/milkshake-oreo.jpg" },
+        { "name": { "en": "Milkshake Nutella", "fr": "Milkshake Nutella" }, "desc": null, "price": 7.00, "image": "img/menu/milkshake-nutella.jpg" },
+        { "name": { "en": "Milkshake Raffaello", "fr": "Milkshake Raffaello" }, "desc": null, "price": 7.00, "image": "img/menu/milkshake-raffaello.jpg" },
+        { "name": { "en": "Milkshake KitKat", "fr": "Milkshake KitKat" }, "desc": null, "price": 7.00, "image": null },
+        { "name": { "en": "Milkshake Bounty", "fr": "Milkshake Bounty" }, "desc": null, "price": 7.00, "image": null },
+        { "name": { "en": "Milkshake Reese", "fr": "Milkshake Reese" }, "desc": null, "price": 7.00, "image": null }
+      ]
+    },
+    {
+      "id": "kap-desserts",
+      "name": {
+        "en": "Kap Desserts (Kap Salty Waffle)",
+        "fr": "Kap Desserts (Kap Salty Waffle)"
+      },
+      "items": [
+        {
+          "name": { "en": "The Gourmet", "fr": "The Gourmet" },
+          "desc": {
+            "en": "Regular waffle, Nutella, 2 scoops of vanilla, and whipped cream.",
+            "fr": "Gaufre régulière, Nutella, 2 boules de vanille et crème fouettée."
+          },
+          "price": 13.99, "image": "img/menu/dessert-gourmet.jpg"
+        },
+        {
+          "name": { "en": "The Classic", "fr": "The Classic" },
+          "desc": {
+            "en": "Regular waffle, Nutella, hazelnut, and banana.",
+            "fr": "Gaufre régulière, Nutella, noisettes et banane."
+          },
+          "price": 11.99, "priceEstimated": true, "image": null, "photoMissing": true
+        }
+      ]
+    }
+  ]
+}

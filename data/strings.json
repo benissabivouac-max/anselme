@@ -1,0 +1,169 @@
+{
+  "_comment": "All UI copy for both pages, in both languages. tools/build.py renders index/menu html from these plus data/menu.json. Prices are never stored here — they come from menu.json so there is exactly one place to change them.",
+
+  "site": {
+    "brand": "Kapsalon",
+    "address": "3855 Decarie Blvd, Montreal",
+    "poweredBy": "Powered by"
+  },
+
+  "en": {
+    "lang": "en",
+    "langSwitchLabel": "Français",
+    "menuTitle": "Kapsalon",
+    "menuDesc": "Kapsalon - Freestyle Food. Order delivery or pickup. 3855 Decarie Blvd, Montreal.",
+    "homeTitle": "Kapsalon — Freestyle Food, Montreal",
+    "homeDesc": "Fries under melted cheese, piled with salad and sauce. The Dutch street-food classic, freestyled in Montreal — as burgers, as waffles, as shakes. 3855 Decarie Blvd.",
+
+    "skipToContent": "Skip to content",
+    "menuAria": "Menu",
+    "closeMenu": "Close menu",
+    "signIn": "Sign in",
+    "home": "Home",
+    "register": "Register",
+
+    "delivery": "Delivery",
+    "pickup": "Pickup",
+    "closed": "Closed",
+    "opens": "Opens",
+    "moreInfo": "More Info",
+    "searchPlaceholder": "Search menu...",
+    "categories": "Categories",
+    "categoriesAria": "Menu categories",
+
+    "order": "Order",
+    "orderNow": "Order now",
+    "whatIsIt": "What's a kapsalon?",
+    "heroKicker": "Freestyle Food · Montreal",
+    "heroLede": "Fries under melted cheese, piled with salad, olives and sauce. The Dutch street-food classic — freestyled here as burgers, waffles and shakes.",
+
+    "buildKicker": "The build",
+    "buildTitle": "What's actually<br>in a kapsalon",
+    "buildLede": "It arrives in a foil tray, built in layers, and eaten straight out of it. Order it kids, medium or large — the base is always fries.",
+    "buildCta": "See the sizes",
+    "trayCaption": "Top of the tray, down to the base",
+    "layers": [
+      { "name": "Sauce",  "note": "Garlic white sauce, drizzled over everything" },
+      { "name": "Salad",  "note": "Arugula, cherry tomato, cucumber, green olives" },
+      { "name": "Cheese", "note": "Melted over the top until it goes golden" },
+      { "name": "Fries",  "note": "The base is with fries" }
+    ],
+
+    "freestyleKicker": "No rules",
+    "freestyleTitle": "One idea,<br>cooked five ways",
+    "freestyleLede": "A waffle works as a bun. Beef works on a waffle. That's the whole idea.",
+    "ways": [
+      { "name": "Kapsalons",   "note": "Kids, medium, large. The original." },
+      { "name": "Kap Burgers", "note": "Poppyseed buns, double cheddar." },
+      { "name": "Kap Waffles", "note": "The bun is a waffle. Savoury." },
+      { "name": "Kap Salads",  "note": "Caesar, Greek, cabbage, salmon." },
+      { "name": "Milkshakes",  "note": "Oreo, Bueno, Nutella, KitKat." }
+    ],
+
+    "picksKicker": "Start here",
+    "picksTitle": "If it's your first time",
+    "picksNotes": [
+      "The one to start with",
+      "Double beef, double cheddar",
+      "Waffle, Nutella, vanilla, cream",
+      "Seven flavours on the menu"
+    ],
+    "picksCta": "See the full menu",
+
+    "findKicker": "Find us",
+    "findCta": "Order for delivery or pickup",
+    "ticketHead": "Kapsalon · Freestyle Food",
+    "ticketAddress": "Address",
+    "ticketOrdering": "Ordering",
+    "ticketOrderingValue": "Delivery & pickup",
+    "ticketMenu": "Menu",
+    "ticketMenuValue": "{categories} categories, {items} items",
+    "ticketFoot": "See live hours and availability on the menu page",
+
+    "footerName": "Kapsalon — Freestyle Food",
+    "footerMenu": "Menu",
+    "footerBuild": "The build",
+    "footerFind": "Find us"
+  },
+
+  "fr": {
+    "lang": "fr",
+    "langSwitchLabel": "English",
+    "menuTitle": "Kapsalon",
+    "menuDesc": "Kapsalon - Freestyle Food. Commandez en livraison ou en cueillette. 3855 boul. Décarie, Montréal.",
+    "homeTitle": "Kapsalon — Freestyle Food, Montréal",
+    "homeDesc": "Des frites sous le fromage fondu, garnies de salade et de sauce. Le classique de la rue néerlandaise, revisité à Montréal — en burger, en gaufre, en milkshake. 3855 boul. Décarie.",
+
+    "skipToContent": "Aller au contenu",
+    "menuAria": "Menu",
+    "closeMenu": "Fermer le menu",
+    "signIn": "Se connecter",
+    "home": "Accueil",
+    "register": "S'inscrire",
+
+    "delivery": "Livraison",
+    "pickup": "Cueillette",
+    "closed": "Fermé",
+    "opens": "Ouvre",
+    "moreInfo": "Plus d'infos",
+    "searchPlaceholder": "Rechercher au menu...",
+    "categories": "Catégories",
+    "categoriesAria": "Catégories du menu",
+
+    "order": "Commander",
+    "orderNow": "Commander",
+    "whatIsIt": "C'est quoi un kapsalon ?",
+    "heroKicker": "Freestyle Food · Montréal",
+    "heroLede": "Des frites sous le fromage fondu, garnies de salade, d'olives et de sauce. Le classique de la rue néerlandaise — revisité ici en burger, en gaufre et en milkshake.",
+
+    "buildKicker": "La composition",
+    "buildTitle": "Ce qu'il y a<br>dans un kapsalon",
+    "buildLede": "Servi dans une barquette en aluminium, monté en couches, et mangé directement dedans. Format enfant, moyen ou grand — la base est toujours des frites.",
+    "buildCta": "Voir les formats",
+    "trayCaption": "Du dessus de la barquette jusqu'à la base",
+    "layers": [
+      { "name": "Sauce",   "note": "Sauce blanche à l'ail, versée sur le tout" },
+      { "name": "Salade",  "note": "Roquette, tomates cerises, concombre, olives vertes" },
+      { "name": "Fromage", "note": "Fondu sur le dessus jusqu'à ce qu'il dore" },
+      { "name": "Frites",  "note": "La base est avec frites" }
+    ],
+
+    "freestyleKicker": "Aucune règle",
+    "freestyleTitle": "Une idée,<br>cinq façons",
+    "freestyleLede": "Une gaufre fait un très bon pain. Le bœuf passe très bien sur une gaufre. C'est toute l'idée.",
+    "ways": [
+      { "name": "Kapsalons",   "note": "Enfant, moyen, grand. L'original." },
+      { "name": "Kap Burgers", "note": "Pains au pavot, double cheddar." },
+      { "name": "Kap Waffles", "note": "Le pain, c'est une gaufre. Salée." },
+      { "name": "Kap Salades", "note": "César, grecque, chou, saumon." },
+      { "name": "Milkshakes",  "note": "Oreo, Bueno, Nutella, KitKat." }
+    ],
+
+    "picksKicker": "Commencez ici",
+    "picksTitle": "Si c'est votre première fois",
+    "picksNotes": [
+      "Celui par lequel commencer",
+      "Double bœuf, double cheddar",
+      "Gaufre, Nutella, vanille, crème",
+      "Sept saveurs au menu"
+    ],
+    "picksCta": "Voir le menu complet",
+
+    "findKicker": "Nous trouver",
+    "findCta": "Commander en livraison ou en cueillette",
+    "ticketHead": "Kapsalon · Freestyle Food",
+    "ticketAddress": "Adresse",
+    "ticketOrdering": "Commandes",
+    "ticketOrderingValue": "Livraison et cueillette",
+    "ticketMenu": "Menu",
+    "ticketMenuValue": "{categories} catégories, {items} items",
+    "ticketFoot": "Consultez les heures d'ouverture sur la page du menu",
+
+    "footerName": "Kapsalon — Freestyle Food",
+    "footerMenu": "Menu",
+    "footerBuild": "La composition",
+    "footerFind": "Nous trouver"
+  },
+
+  "addressFr": "3855 boul. Décarie, Montréal"
+}

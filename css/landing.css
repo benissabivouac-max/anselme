@@ -195,6 +195,26 @@ a { color: inherit; }
   gap: 10px;
   text-decoration: none;
 }
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.langlink {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--ink-soft);
+  padding: 6px 2px;
+  border-bottom: 1.5px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.langlink:hover { color: var(--ink); border-bottom-color: var(--yellow-hot); }
+
 .brandmark-badge { width: 34px; height: 34px; }
 .brandmark-text {
   font-family: var(--display);
@@ -285,7 +305,14 @@ a { color: inherit; }
   margin-bottom: 26px;
 }
 
+/* The sticky header is hidden until you scroll past the hero, so the language
+   switch also lives here — otherwise a French speaker landing on the English
+   page has no visible way to switch. */
 .hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
   font-family: var(--mono);
   font-size: 0.78rem;
   letter-spacing: 0.1em;
@@ -293,6 +320,15 @@ a { color: inherit; }
   color: rgba(255, 252, 240, 0.7);
   margin: 0;
 }
+
+.hero-lang {
+  color: var(--yellow);
+  text-decoration: none;
+  border-bottom: 1.5px solid rgba(247, 222, 85, 0.45);
+  padding-bottom: 2px;
+  transition: border-color 0.15s ease;
+}
+.hero-lang:hover { border-bottom-color: var(--yellow); }
 
 /* ---------- bands ----------------------------------------------------- */
 
