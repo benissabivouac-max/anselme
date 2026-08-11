@@ -69,7 +69,28 @@ a { color: inherit; }
   max-width: var(--wrap);
   margin: 0 auto;
   padding: 14px var(--gutter) 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
 }
+
+/* The drawer also carries a language switch, but it is invisible until you
+   open the drawer — this keeps one in plain sight. */
+.topbar-lang {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--ink-soft);
+  padding: 7px 12px;
+  border: 1.5px solid var(--rule);
+  border-radius: 999px;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+.topbar-lang:hover { border-color: var(--ink); color: var(--ink); }
 
 .burger {
   background: none;

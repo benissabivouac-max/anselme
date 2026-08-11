@@ -174,6 +174,7 @@ def build_menu(menu, strings, lang):
   <button class="burger" id="burgerBtn" aria-label="{e(t['menuAria'])}">
     <span></span><span></span><span></span>
   </button>
+  <a class="topbar-lang" href="{swap}" hreflang="{other}">{e(t['langSwitchLabel'])}</a>
 </header>
 
 <main>
