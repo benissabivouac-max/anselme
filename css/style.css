@@ -44,6 +44,9 @@ body {
 }
 
 img { max-width: 100%; display: block; }
+
+/* keep <img> as the flex/grid child when wrapped in <picture> */
+picture { display: contents; }
 a { color: inherit; }
 
 :focus-visible {
