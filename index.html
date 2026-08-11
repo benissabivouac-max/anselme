@@ -3,485 +3,222 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kapsalon</title>
-<meta name="description" content="Kapsalon - Freestyle Food. Order delivery or pickup. 3855 Decarie Blvd, Montreal.">
+<title>Kapsalon — Freestyle Food, Montreal</title>
+<meta name="description" content="Fries under melted cheese, piled with salad and sauce. The Dutch street-food classic, freestyled in Montreal — as burgers, as waffles, as shakes. 3855 Decarie Blvd.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Figtree:wght@300..800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/landing.css">
 </head>
 <body>
 
-<!-- SIDE MENU -->
-<div class="side-menu-overlay" id="sideMenuOverlay"></div>
-<nav class="side-menu" id="sideMenu">
-  <button class="side-menu-close" id="sideMenuClose" aria-label="Close menu">&times;</button>
+<a class="skip-link" href="#main">Skip to content</a>
 
-  <button class="btn-signin">Sign in</button>
-
-  <ul class="side-menu-links">
-    <li>
-      <a href="#top">
-        <span class="icon icon-home" aria-hidden="true"></span>
-        Home
-      </a>
-    </li>
-    <li>
-      <a href="#register">
-        <span class="icon icon-register" aria-hidden="true"></span>
-        Register
-      </a>
-    </li>
-  </ul>
-
-  <div class="side-menu-divider"></div>
-
-  <ul class="side-menu-links">
-    <li>
-      <a href="#lang">
-        <span class="icon icon-globe" aria-hidden="true"></span>
-        Français
-      </a>
-    </li>
-  </ul>
-
-  <div class="powered-by">Powered by <span class="powered-by-b">B</span><span class="powered-by-r">R</span></div>
-</nav>
-
-<header class="topbar" id="top">
-  <button class="burger" id="burgerBtn" aria-label="Menu">
-    <span></span><span></span><span></span>
-  </button>
+<header class="siteheader" id="siteheader">
+  <a class="brandmark" href="index.html">
+    <img src="img/logo-badge.png" alt="" width="260" height="260" class="brandmark-badge">
+    <span class="brandmark-text">Kapsalon</span>
+  </a>
+  <a class="btn btn-order btn-sm" href="menu.html">Order</a>
 </header>
 
-<main>
+<main id="main">
 
+  <!-- ============ HERO ============ -->
   <section class="hero">
-    <img src="img/hero.jpg" alt="Kapsalon" class="hero-img" width="1170" height="800" fetchpriority="high" decoding="async">
+    <div class="hero-media">
+      <!--
+        PHOTOGRAPHER ASSET SLOT
+        When the video is ready, replace the <img> below with:
+
+        <video class="hero-media-el" autoplay muted loop playsinline
+               poster="img/hero.jpg">
+          <source src="video/hero.webm" type="video/webm">
+          <source src="video/hero.mp4"  type="video/mp4">
+        </video>
+
+        Keep it under ~5 MB, 5-10s, no audio. The poster attribute makes
+        the still show instantly while the video loads.
+      -->
+      <img src="img/hero.jpg" alt="" class="hero-media-el" width="1170" height="346" fetchpriority="high">
+      <div class="hero-scrim" aria-hidden="true"></div>
+    </div>
+
+    <div class="hero-inner">
+      <img src="img/logo-badge.png" alt="" width="260" height="260" class="hero-badge">
+      <p class="kicker kicker-onphoto">Freestyle Food · Montreal</p>
+      <h1 class="hero-title">Kapsalon</h1>
+      <p class="hero-lede">Fries under melted cheese, piled with salad, olives and sauce. The Dutch street-food classic — freestyled here as burgers, waffles and shakes.</p>
+      <div class="hero-actions">
+        <a class="btn btn-order" href="menu.html">Order now</a>
+        <a class="btn btn-ghost" href="#build">What's a kapsalon?</a>
+      </div>
+      <p class="hero-meta">3855 Decarie Blvd, Montreal</p>
+    </div>
   </section>
 
-  <div class="order-toggle">
-    <button class="order-toggle-btn active">Delivery</button>
-    <button class="order-toggle-btn">Pickup</button>
-  </div>
+  <!-- ============ THE BUILD ============ -->
+  <section class="band band-paper" id="build">
+    <div class="wrap build-grid">
 
-  <p class="status-closed">Closed</p>
-  <p class="status-opens">Opens</p>
-  <p class="address">3855 Decarie Blvd, Montreal &nbsp;&bull;&nbsp; <a href="#more-info" class="more-info-link">More Info</a></p>
+      <div class="build-copy">
+        <p class="kicker">The build</p>
+        <h2 class="h2">What's actually<br>in a kapsalon</h2>
+        <p class="lede">It arrives in a foil tray, built in layers, and eaten straight out of it. Order it kids, medium or large — the base is always fries.</p>
+        <a class="btn btn-order" href="menu.html#kapsalon-menu">See the sizes</a>
+      </div>
 
-  <hr class="hr">
+      <div class="tray" id="tray">
+        <div class="tray-rim" aria-hidden="true"></div>
+        <ol class="layers">
+          <li class="layer" data-layer="1">
+            <span class="layer-rule" aria-hidden="true"></span>
+            <span class="layer-name">Sauce</span>
+            <span class="layer-note">Garlic white sauce, drizzled over everything</span>
+          </li>
+          <li class="layer" data-layer="2">
+            <span class="layer-rule" aria-hidden="true"></span>
+            <span class="layer-name">Salad</span>
+            <span class="layer-note">Arugula, cherry tomato, cucumber, green olives</span>
+          </li>
+          <li class="layer" data-layer="3">
+            <span class="layer-rule" aria-hidden="true"></span>
+            <span class="layer-name">Cheese</span>
+            <span class="layer-note">Melted over the top until it goes golden</span>
+          </li>
+          <li class="layer" data-layer="4">
+            <span class="layer-rule" aria-hidden="true"></span>
+            <span class="layer-name">Fries</span>
+            <span class="layer-note">The base is with fries</span>
+          </li>
+        </ol>
+        <p class="tray-caption">Top of the tray, down to the base</p>
+      </div>
 
-  <div class="search-wrap">
-    <input type="text" class="search-input" placeholder="Search menu...">
-    <span class="icon icon-search" aria-hidden="true"></span>
-  </div>
+    </div>
+  </section>
 
-  <nav class="tabs" id="tabs">
-    <button class="tab active" data-target="student-promo">Student promo</button>
-    <button class="tab" data-target="kapsalon-menu">Kapsalon Menu</button>
-    <button class="tab" data-target="appetizers">Appetizers</button>
-    <button class="tab" data-target="kap-burgers">Kap Burgers</button>
-    <button class="tab" data-target="kap-waffles">Kap Waffles</button>
-    <button class="tab" data-target="chicken-menu">Chicken Menu</button>
-    <button class="tab" data-target="kap-tex-mex">KAP Tex-Mex</button>
-    <button class="tab" data-target="kap-salads">Kap Salads</button>
-    <button class="tab" data-target="milkshakes">Milkshakes</button>
-    <button class="tab" data-target="kap-desserts">Kap Desserts (Kap Salty Waffle)</button>
-  </nav>
-  <hr class="hr">
+  <!-- ============ FREESTYLE ============ -->
+  <section class="band band-ink" id="freestyle">
+    <div class="wrap">
+      <p class="kicker">No rules</p>
+      <h2 class="h2">One idea,<br>cooked five ways</h2>
+      <p class="lede">A waffle works as a bun. Beef works on a waffle. That's the whole idea.</p>
 
-  <div class="menu">
+      <ul class="ways">
+        <li class="way way-lg">
+          <img src="img/menu/kapsalon-large.jpg" alt="Large Kapsalon in a foil tray" width="390" height="386" loading="lazy" decoding="async">
+          <div class="way-body">
+            <h3 class="way-name">Kapsalons</h3>
+            <p class="way-note">Kids, medium, large. The original.</p>
+          </div>
+        </li>
+        <li class="way">
+          <img src="img/menu/big-boss.jpg" alt="The Big Boss burger" width="390" height="386" loading="lazy" decoding="async">
+          <div class="way-body">
+            <h3 class="way-name">Kap Burgers</h3>
+            <p class="way-note">Poppyseed buns, double cheddar.</p>
+          </div>
+        </li>
+        <li class="way">
+          <img src="img/menu/waffle-spicy-cocktail.jpg" alt="Waffle Spicy Cocktail" width="390" height="386" loading="lazy" decoding="async">
+          <div class="way-body">
+            <h3 class="way-name">Kap Waffles</h3>
+            <p class="way-note">The bun is a waffle. Savoury.</p>
+          </div>
+        </li>
+        <li class="way">
+          <img src="img/menu/caesar-salad.jpg" alt="Caesar Salad" width="390" height="385" loading="lazy" decoding="async">
+          <div class="way-body">
+            <h3 class="way-name">Kap Salads</h3>
+            <p class="way-note">Caesar, Greek, cabbage, salmon.</p>
+          </div>
+        </li>
+        <li class="way">
+          <img src="img/menu/milkshake-oreo.jpg" alt="Milkshake Oreo" width="390" height="386" loading="lazy" decoding="async">
+          <div class="way-body">
+            <h3 class="way-name">Milkshakes</h3>
+            <p class="way-note">Oreo, Bueno, Nutella, KitKat.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
 
-    <section class="menu-category" id="student-promo">
-      <h2>Student promo</h2>
+  <!-- ============ PICKS ============ -->
+  <section class="band band-yellow" id="picks">
+    <div class="wrap">
+      <p class="kicker">Start here</p>
+      <h2 class="h2">If it's your first time</h2>
 
-      <div class="item">
-        <div class="item-body item-body-full">
-          <h3>Small Kapsalon + Drink</h3>
-          <p class="item-price">$10.00</p>
+      <ul class="picks">
+        <li class="pick">
+          <img src="img/menu/kapsalon-medium.jpg" alt="" width="390" height="386" loading="lazy" decoding="async">
+          <span class="pick-name">Medium Kapsalon</span>
+          <span class="pick-note">The one to start with</span>
+          <span class="pick-price">$13.00</span>
+        </li>
+        <li class="pick">
+          <img src="img/menu/big-boss.jpg" alt="" width="390" height="386" loading="lazy" decoding="async">
+          <span class="pick-name">The Big Boss</span>
+          <span class="pick-note">Double beef, double cheddar</span>
+          <span class="pick-price">$15.75</span>
+        </li>
+        <li class="pick">
+          <img src="img/menu/dessert-gourmet.jpg" alt="" width="390" height="386" loading="lazy" decoding="async">
+          <span class="pick-name">The Gourmet</span>
+          <span class="pick-note">Waffle, Nutella, vanilla, cream</span>
+          <span class="pick-price">$13.99</span>
+        </li>
+        <li class="pick">
+          <img src="img/menu/milkshake-oreo.jpg" alt="" width="390" height="386" loading="lazy" decoding="async">
+          <span class="pick-name">Milkshake Oreo</span>
+          <span class="pick-note">Seven flavours on the menu</span>
+          <span class="pick-price">$7.00</span>
+        </li>
+      </ul>
+
+      <a class="btn btn-ink" href="menu.html">See the full menu</a>
+    </div>
+  </section>
+
+  <!-- ============ FIND US ============ -->
+  <section class="band band-paper" id="find">
+    <div class="wrap find-grid">
+      <div>
+        <p class="kicker">Find us</p>
+        <h2 class="h2 h2-address">3855 Decarie Blvd<br>Montreal</h2>
+        <div class="find-actions">
+          <a class="btn btn-order" href="menu.html">Order for delivery or pickup</a>
         </div>
       </div>
-    </section>
 
-    <section class="menu-category" id="kapsalon-menu">
-      <h2>Kapsalon Menu</h2>
-
-      <div class="item">
-        <img src="img/menu/kapsalon-kids.jpg" alt="Kids Kapsalon" class="item-img" loading="lazy" decoding="async" width="390" height="386">
-        <div class="item-body">
-          <h3>Kids Kapsalon</h3>
-          <p class="item-desc">The base is with fries</p>
-          <p class="item-price">$9.99</p>
-        </div>
+      <div class="ticket">
+        <p class="ticket-head">Kapsalon · Freestyle Food</p>
+        <dl class="ticket-rows">
+          <div class="ticket-row"><dt>Address</dt><dd>3855 Decarie Blvd, Montreal</dd></div>
+          <div class="ticket-row"><dt>Ordering</dt><dd>Delivery &amp; pickup</dd></div>
+          <div class="ticket-row"><dt>Menu</dt><dd>10 categories, 50+ items</dd></div>
+        </dl>
+        <p class="ticket-foot">See live hours and availability on the menu page</p>
       </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <img src="img/menu/kapsalon-medium.jpg" alt="Medium Kapsalon" class="item-img" loading="lazy" decoding="async" width="390" height="386">
-        <div class="item-body">
-          <h3>Medium Kapsalon</h3>
-          <p class="item-desc">The base is with fries</p>
-          <p class="item-price">$13.00</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <img src="img/menu/kapsalon-large.jpg" alt="Large Kapsalon" class="item-img" loading="lazy" decoding="async" width="390" height="386">
-        <div class="item-body">
-          <h3>Large Kapsalon</h3>
-          <p class="item-desc">The base is with fries</p>
-          <p class="item-price">$16.00</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="menu-category" id="appetizers">
-      <h2>Appetizers</h2>
-
-      <div class="item">
-        <img src="img/menu/mozzarella-sticks.jpg" alt="3 Mozzarella Sticks" class="item-img" loading="lazy" decoding="async" width="390" height="386">
-        <div class="item-body">
-          <h3>3 Mozzarella Sticks</h3>
-          <p class="item-desc">(3 pieces)</p>
-          <p class="item-price">$5.99</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <img src="img/menu/falafels.jpg" alt="4 Falafels" class="item-img" loading="lazy" decoding="async" width="390" height="386">
-        <div class="item-body">
-          <h3>4 Falafels</h3>
-          <p class="item-desc">4 pieces</p>
-          <p class="item-price">$5.99</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <img src="img/menu/onion-rings.jpg" alt="Onion Rings" class="item-img" loading="lazy" decoding="async" width="390" height="386">
-        <div class="item-body">
-          <h3>Onion Rings</h3>
-          <p class="item-price">$5.99</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <img src="img/menu/sweet-potatoes.jpg" alt="Sweet Potatoes" class="item-img" loading="lazy" decoding="async" width="390" height="385">
-        <div class="item-body">
-          <h3>Sweet Potatoes</h3>
-          <p class="item-price">$5.99</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="menu-category" id="kap-burgers">
-      <h2>Kap Burgers</h2>
-
-      <div class="item">
-        <img src="img/menu/classic-burger.jpg" alt="The Classic Burger" class="item-img" loading="lazy" decoding="async" width="390" height="386">
-        <div class="item-body">
-          <h3>The Classic Burger</h3>
-          <p class="item-desc">Ground beef, cheddar, caramelized onion, mushroom, arugula, and house sauce.</p>
-          <p class="item-price">$12.99</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <img src="img/menu/big-boss.jpg" alt="The Big Boss" class="item-img" loading="lazy" decoding="async" width="390" height="386">
-        <div class="item-body">
-          <h3>The Big Boss</h3>
-          <p class="item-desc">Double ground beef, double cheddar, caramelized onion, pickle, beef bacon, and house sauce.</p>
-          <p class="item-price">$15.75</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <img src="img/menu/crispy-chicken-burger.jpg" alt="The Crispy Chicken Burger" class="item-img" loading="lazy" decoding="async" width="390" height="387">
-        <div class="item-body">
-          <h3>The Crispy Chicken Burger</h3>
-          <p class="item-desc">Crispy chicken filet, red cabbage, cheddar, pickle, and honey mustard.</p>
-          <p class="item-price">$14.75</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <img src="img/menu/italian-burger.jpg" alt="The Italian Burger" class="item-img" loading="lazy" decoding="async" width="390" height="386">
-        <div class="item-body">
-          <h3>The Italian Burger</h3>
-          <p class="item-desc">Ground beef, cheddar, caramelized onion, mozza stick, arugula, and pesto sauce.</p>
-          <p class="item-price">$15.25</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <div class="item-img item-img-placeholder" aria-hidden="true"></div>
-        <div class="item-body">
-          <h3>The Black Bun Burger</h3>
-          <p class="item-desc">Double ground beef, double cheddar, fried onion, and bbq sauce.</p>
-          <p class="item-price">$15.75</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <div class="item-body item-body-full">
-          <h3>The Veggie Burger</h3>
-          <p class="item-desc">Vegetarian meat, humus, mushroom, arugula, and house sauce.</p>
-          <p class="item-price">$12.99</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="menu-category" id="kap-waffles">
-      <h2>Kap Waffles</h2>
-
-      <div class="item">
-        <div class="item-img item-img-placeholder" aria-hidden="true"></div>
-        <div class="item-body">
-          <h3>The Classic Waffle</h3>
-          <p class="item-desc">Crispy chicken fillet, red cabbage, cheddar cheese, avocado, mustard-honey.</p>
-          <p class="item-price">$15.99</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <img src="img/menu/waffle-spicy-cocktail.jpg" alt="Waffle Spicy Cocktail" class="item-img" loading="lazy" decoding="async" width="390" height="386">
-        <div class="item-body">
-          <h3>Waffle Spicy Cocktail</h3>
-          <p class="item-desc">Crispy chicken fillet, red cabbage, jalapeno cheddar, pickle, and hot sauce.</p>
-          <p class="item-price">$15.99</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <img src="img/menu/beef-waffle.jpg" alt="The Beef Waffle" class="item-img" loading="lazy" decoding="async" width="390" height="319">
-        <div class="item-body">
-          <h3>The Beef Waffle</h3>
-          <p class="item-desc">Ground beef, caramelized onion, cheddar cheese, red cabbage, pickle, and bbq&hellip;</p>
-          <p class="item-price">$15.99</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="menu-category" id="chicken-menu">
-      <h2>Chicken Menu</h2>
-
-      <div class="item">
-        <div class="item-body item-body-full">
-          <h3>3 Chicken Tenders</h3>
-          <p class="item-desc">Chicken Tenders only</p>
-          <p class="item-price">$8.99</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <div class="item-body item-body-full">
-          <h3>6 Chicken Tenders</h3>
-          <p class="item-desc">Chicken Tenders only</p>
-          <p class="item-price">$17.00</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <div class="item-body item-body-full">
-          <h3>6 Chicken Wings</h3>
-          <p class="item-desc">Chicken Wings only</p>
-          <p class="item-price">$7.99</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <div class="item-body item-body-full">
-          <h3>12 Chicken Wings</h3>
-          <p class="item-desc">Chicken Wings only</p>
-          <p class="item-price">$15.99</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <div class="item-body item-body-full">
-          <h3>6 Chicken Nuggets</h3>
-          <p class="item-desc">Chicken Nuggets only</p>
-          <p class="item-price">$6.99</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <div class="item-body item-body-full">
-          <h3>12 Chicken Nuggets</h3>
-          <p class="item-desc">Chicken Nuggets only</p>
-          <p class="item-price">$11.99</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="menu-category" id="kap-tex-mex">
-      <h2>KAP Tex-Mex</h2>
-
-      <div class="item">
-        <div class="item-body item-body-full">
-          <h3>Fiesta Assortment</h3>
-          <p class="item-desc">3 Poppers, 3 Chicken Tenders, 3 Mozzarella Sticks</p>
-          <p class="item-price">$14.99</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <div class="item-body item-body-full">
-          <h3>Crispy Assortment</h3>
-          <p class="item-desc">3 Chicken Wings, 3 Nuggets, and Onion Rings</p>
-          <p class="item-price">$14.99</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="menu-category" id="kap-salads">
-      <h2>Kap Salads</h2>
-
-      <div class="item">
-        <img src="img/menu/caesar-salad.jpg" alt="Caesar Salad" class="item-img" loading="lazy" decoding="async" width="390" height="385">
-        <div class="item-body">
-          <h3>Caesar Salad</h3>
-          <p class="item-desc">Arugula, parmesan, crouton, and poullet.</p>
-          <p class="item-price">$14.50</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <img src="img/menu/greek-salad.jpg" alt="Greek Salad" class="item-img" loading="lazy" decoding="async" width="390" height="386">
-        <div class="item-body">
-          <h3>Greek Salad</h3>
-          <p class="item-desc">Cucumber, tomato, onion, and feta cheese.</p>
-          <p class="item-price">$14.00</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <div class="item-body item-body-full">
-          <h3>Cabbage Salad</h3>
-          <p class="item-desc">Cabbage, carrot, and chef's seasoning.</p>
-          <p class="item-price">$10.99</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <div class="item-img item-img-placeholder" aria-hidden="true"></div>
-        <div class="item-body">
-          <h3>Smoked Salmon Salad</h3>
-          <p class="item-desc"></p>
-          <p class="item-price"></p>
-        </div>
-      </div>
-    </section>
-
-    <section class="menu-category" id="milkshakes">
-      <h2>Milkshakes</h2>
-
-      <div class="item">
-        <img src="img/menu/milkshake-bueno.jpg" alt="Milkshake Bueno" class="item-img" loading="lazy" decoding="async" width="390" height="386">
-        <div class="item-body">
-          <h3>Milkshake Bueno</h3>
-          <p class="item-price">$7.00</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <img src="img/menu/milkshake-oreo.jpg" alt="Milkshake Oreo" class="item-img" loading="lazy" decoding="async" width="390" height="386">
-        <div class="item-body">
-          <h3>Milkshake Oreo</h3>
-          <p class="item-price">$7.00</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <img src="img/menu/milkshake-nutella.jpg" alt="Milkshake Nutella" class="item-img" loading="lazy" decoding="async" width="390" height="387">
-        <div class="item-body">
-          <h3>Milkshake Nutella</h3>
-          <p class="item-price">$7.00</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <img src="img/menu/milkshake-raffaello.jpg" alt="Milkshake Raffaello" class="item-img" loading="lazy" decoding="async" width="390" height="386">
-        <div class="item-body">
-          <h3>Milkshake Raffaello</h3>
-          <p class="item-price">$7.00</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <div class="item-body item-body-full">
-          <h3>Milkshake KitKat</h3>
-          <p class="item-price">$7.00</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <div class="item-body item-body-full">
-          <h3>Milkshake Bounty</h3>
-          <p class="item-price">$7.00</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <div class="item-body item-body-full">
-          <h3>Milkshake Reese</h3>
-          <p class="item-price">$7.00</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="menu-category" id="kap-desserts">
-      <h2>Kap Desserts (Kap Salty Waffle)</h2>
-
-      <div class="item">
-        <img src="img/menu/dessert-gourmet.jpg" alt="The Gourmet" class="item-img" loading="lazy" decoding="async" width="390" height="386">
-        <div class="item-body">
-          <h3>The Gourmet</h3>
-          <p class="item-desc">Regular waffle, Nutella, 2 scoops of vanilla, and whipped cream.</p>
-          <p class="item-price">$13.99</p>
-        </div>
-      </div>
-      <hr class="hr item-divider">
-
-      <div class="item">
-        <div class="item-img item-img-placeholder" aria-hidden="true"></div>
-        <div class="item-body">
-          <h3>The Classic</h3>
-          <p class="item-desc">Regular waffle, Nutella, hazelnut, and banana.</p>
-          <p class="item-price">$11.99</p>
-        </div>
-      </div>
-    </section>
-
-  </div>
+    </div>
+  </section>
 
 </main>
 
-<script src="js/main.js"></script>
+<footer class="sitefooter">
+  <div class="wrap footer-inner">
+    <img src="img/logo-badge.png" alt="" width="260" height="260" class="footer-badge">
+    <p class="footer-name">Kapsalon — Freestyle Food</p>
+    <nav class="footer-nav">
+      <a href="menu.html">Menu</a>
+      <a href="#build">The build</a>
+      <a href="#find">Find us</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="js/landing.js"></script>
 </body>
 </html>
